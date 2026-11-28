@@ -1,2 +1,4 @@
 .env
 rov.log
+.DS_Store
+__pycache__/

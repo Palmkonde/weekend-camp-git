@@ -1,8 +1,7 @@
-print("Hello P'Due")
+from calc import calc
 
-print("Moew")
-
-def add(a: int, b: int) -> int:
-    return a + b
-
-# added in something
+assert calc(2, "+", 3) == 5
+assert calc(5, "-", 7) == -2
+assert calc(4, "*", 2.5) == 10
+assert calc(1, "/", 4) == 0.25
+print("ok")
