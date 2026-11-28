@@ -1,3 +1,3 @@
 print("Hello P'Due")
 
-print("Hello pleng")
+pint("Moew")
